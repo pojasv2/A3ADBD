@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<architect-project version="1.0" appversion="1.0.8">
+ <project-name>a3adbd</project-name>
+ <print-settings numCopies="1" zoom="1.0" pageNumbersPrinted="true" orientation="1" paperWidth="612.0" paperHeight="792.0" leftBorder="50.0" rightBorder="50.0" topBorder="50.0" bottomBorder="50.0" />
+ <project-data-sources>
+  <data-source id="DS0">
+   <property key="Logical" value="PlayPen Database" />
+  </data-source>
+ </project-data-sources>
+ <source-databases>
+ </source-databases>
+ <target-database id="ppdb" dbcs-ref="DS0">
+  <table id="TAB1" populated="true" UUID="4ce7c2a4-48a6-4eee-8fa0-dc68225550fe" name="usuario" objectType="TABLE" physicalName="usuario" >
+   <remarks></remarks>
+   <folder id="FOLTAB11" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL2" populated="true" UUID="0e3a0e0a-43a9-4f9f-ad80-4543523ba20b" autoIncrement="true" autoIncrementSequenceName="usuario_usuario_id_seq" defaultValue="" name="usuario_id" nullable="0" physicalName="usuario_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL3" populated="true" UUID="a0c75515-a8f6-4b67-9241-e0a304666d8f" autoIncrement="false" autoIncrementSequenceName="usuario_nome_seq" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL4" populated="true" UUID="390ebd5a-851b-45c5-bc52-3e3dfbbd3a0f" autoIncrement="false" autoIncrementSequenceName="usuario_email_seq" defaultValue="" name="email" nullable="0" physicalName="email" precision="255" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL5" populated="true" UUID="d2ae82ee-bd4c-4055-ae48-ccf1aaac9a0c" autoIncrement="false" autoIncrementSequenceName="usuario_telefone_seq" defaultValue="" name="telefone" nullable="0" physicalName="telefone" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL6" populated="true" UUID="0cd63a5a-38de-41e1-856d-373e62f64627" autoIncrement="false" autoIncrementSequenceName="usuario_data_nascimento_seq" defaultValue="" name="data_nascimento" nullable="0" physicalName="data_nascimento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB13" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB12" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB14" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX7" populated="true" UUID="11bd1a4d-7e8c-49e2-9c30-202335f65787" clustered="false" name="usuario_pk" physicalName="usuario_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC8" populated="true" UUID="c504b7cc-6efe-40a2-b2a7-d46c84ad399a" ascendingOrDescending="UNSPECIFIED" column-ref="COL2" name="usuario_id" physicalName="usuario_id" />
+    </index>
+    <index id="IDX9" populated="true" UUID="491b9ea2-85da-48f2-a526-3ab17e6a9563" clustered="false" name="usuario_email_unique" physicalName="usuario_email_unique" primaryKeyIndex="false" unique="true" >
+     <index-column id="IDC10" populated="true" UUID="dfc45548-6eae-4952-9677-7856163822bf" ascendingOrDescending="UNSPECIFIED" column-ref="COL4" name="email" physicalName="email" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB11" populated="true" UUID="1893d4e5-ba8e-4461-b098-d331eaa9d3e7" name="filme" objectType="TABLE" physicalName="filme" >
+   <remarks></remarks>
+   <folder id="FOLTAB111" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL12" populated="true" UUID="560f4f6f-a2ce-43c6-a050-27b649779101" autoIncrement="true" autoIncrementSequenceName="filme_filme_id_seq" defaultValue="" name="filme_id" nullable="0" physicalName="filme_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL13" populated="true" UUID="66a136fe-afb8-4109-bd0c-eb726f0c88fb" autoIncrement="false" autoIncrementSequenceName="filme_titulo_seq" defaultValue="" name="titulo" nullable="0" physicalName="titulo" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL14" populated="true" UUID="70ef22f8-1286-4553-9aff-b437899f35f5" autoIncrement="false" autoIncrementSequenceName="filme_duracao_minutos_seq" defaultValue="" name="duracao_minutos" nullable="0" physicalName="duracao_minutos" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL15" populated="true" UUID="feb2aa1e-fd70-40c1-8fdf-b30ebe55a8f1" autoIncrement="false" autoIncrementSequenceName="filme_ano_lancamento_seq" defaultValue="" name="ano_lancamento" nullable="0" physicalName="ano_lancamento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL16" populated="true" UUID="e3b54a87-bee3-4727-a9f3-8a78aad2625a" autoIncrement="false" autoIncrementSequenceName="diretor_diretor_id_seq" defaultValue="" name="diretor_id" nullable="0" physicalName="diretor_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB113" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB112" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB114" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX17" populated="true" UUID="3912f2bc-adea-4060-9992-698448ca3bc3" clustered="false" name="filme_pk" physicalName="filme_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC18" populated="true" UUID="31b52a8e-1a86-4311-9c70-421b13e5aaa7" ascendingOrDescending="UNSPECIFIED" column-ref="COL12" name="filme_id" physicalName="filme_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB19" populated="true" UUID="54881284-918c-444f-85f1-361b3d3869a8" name="diretor" objectType="TABLE" physicalName="diretor" >
+   <remarks></remarks>
+   <folder id="FOLTAB191" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL20" populated="true" UUID="33ccaae5-eb2d-467e-bf99-ce393ca140e8" autoIncrement="true" autoIncrementSequenceName="diretor_diretor_id_seq_1" defaultValue="" name="diretor_id" nullable="0" physicalName="diretor_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL21" populated="true" UUID="0d46fd9a-619e-47cb-86f9-f387db506075" autoIncrement="false" autoIncrementSequenceName="diretor_nome_seq" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL22" populated="true" UUID="a61070e5-a330-4586-a266-d90416abfc31" autoIncrement="false" autoIncrementSequenceName="diretor_nacionalidade_seq" defaultValue="" name="nacionalidade" nullable="0" physicalName="nacionalidade" precision="30" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL23" populated="true" UUID="82c0d472-a0c0-421e-98fa-d30e8d67cecc" autoIncrement="false" autoIncrementSequenceName="diretor_data_nascimento_seq" defaultValue="" name="data_nascimento" nullable="0" physicalName="data_nascimento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB193" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB192" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB194" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX24" populated="true" UUID="9b79e2e5-4b83-44fa-8175-502256013d35" clustered="false" name="diretor_pk" physicalName="diretor_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC25" populated="true" UUID="f1ae3a1e-2d22-4348-b52b-79e325faf741" ascendingOrDescending="UNSPECIFIED" column-ref="COL20" name="diretor_id" physicalName="diretor_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB26" populated="true" UUID="e7cd336e-f0ff-4a6a-af64-15123deff51e" name="avaliacao" objectType="TABLE" physicalName="avaliacao" >
+   <remarks></remarks>
+   <folder id="FOLTAB261" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL27" populated="true" UUID="e1cd5e2b-64e3-4109-ac26-5963dd1f2449" autoIncrement="true" autoIncrementSequenceName="avaliacao_avaliacao_id_seq" defaultValue="" name="avaliacao_id" nullable="0" physicalName="avaliacao_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL28" populated="true" UUID="e3035669-40a9-4b94-8ffc-32ec45b9e87b" autoIncrement="false" autoIncrementSequenceName="avaliacao_nota_seq" defaultValue="" name="nota" nullable="0" physicalName="nota" precision="2" referenceCount="1" scale="1" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks></remarks>
+    </column>
+    <column id="COL29" populated="true" UUID="7dc70b9d-8671-4a0f-9ad5-0b9a1173e9a1" autoIncrement="false" autoIncrementSequenceName="avaliacao_data_avaliacao_seq" defaultValue="" name="data_avaliacao" nullable="0" physicalName="data_avaliacao" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL30" populated="true" UUID="ea938f1e-36b0-4fbe-a9ff-f90d9f3eaa36" autoIncrement="false" autoIncrementSequenceName="avaliacao_comentario_seq" defaultValue="" name="comentario" nullable="1" physicalName="comentario" precision="1000" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL31" populated="true" UUID="370dc66e-b77a-447b-bd9e-6e26a32c655a" autoIncrement="false" autoIncrementSequenceName="usuario_usuario_id_seq_1" defaultValue="" name="usuario_id" nullable="0" physicalName="usuario_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL32" populated="true" UUID="2123bd5a-94b6-4d8f-a27b-abf8fa42cac2" autoIncrement="false" autoIncrementSequenceName="filme_filme_id_seq_1" defaultValue="" name="filme_id" nullable="0" physicalName="filme_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB263" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB262" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB264" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX33" populated="true" UUID="8c59fc0c-b56e-45ce-af80-46a8c7153262" clustered="false" name="avaliacao_pk" physicalName="avaliacao_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC34" populated="true" UUID="cf3975bc-cbcc-4f1d-9323-16ade64f434c" ascendingOrDescending="UNSPECIFIED" column-ref="COL27" name="avaliacao_id" physicalName="avaliacao_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB35" populated="true" UUID="5946411d-02e1-49a7-b95d-cb33b3859f78" name="ator" objectType="TABLE" physicalName="ator" >
+   <remarks></remarks>
+   <folder id="FOLTAB351" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL36" populated="true" UUID="22576e6a-1ec2-4ef9-8ed9-3a8a4372fd50" autoIncrement="true" autoIncrementSequenceName="ator_ator_id_seq" defaultValue="" name="ator_id" nullable="0" physicalName="ator_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL37" populated="true" UUID="08843221-6361-4568-baa4-f59bea7bd1b7" autoIncrement="false" autoIncrementSequenceName="ator_nome_seq" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL38" populated="true" UUID="2acb2be4-e8f6-4ecd-bef6-efdd00d42dc0" autoIncrement="false" autoIncrementSequenceName="ator_data_nascimento_seq" defaultValue="" name="data_nascimento" nullable="0" physicalName="data_nascimento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB353" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB352" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB354" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX39" populated="true" UUID="56b5700f-5cda-4198-86e6-5f80d01c4b6a" clustered="false" name="ator_pk" physicalName="ator_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC40" populated="true" UUID="ab710c45-7c41-41e2-81cb-4e5e6d3abd70" ascendingOrDescending="UNSPECIFIED" column-ref="COL36" name="ator_id" physicalName="ator_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB41" populated="true" UUID="df37d47d-2d72-4843-8467-6fea10e57282" name="genero" objectType="TABLE" physicalName="genero" >
+   <remarks></remarks>
+   <folder id="FOLTAB411" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL42" populated="true" UUID="713a76bb-84bf-4119-9e03-b4c91ea80e36" autoIncrement="false" autoIncrementSequenceName="genero_genero_id_seq" defaultValue="" name="genero_id" nullable="0" physicalName="genero_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL43" populated="true" UUID="9c79878b-9376-496a-b407-09b028e4e6ba" autoIncrement="false" autoIncrementSequenceName="genero_nome_seq" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="30" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB413" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB412" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB414" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX44" populated="true" UUID="733d5443-a759-43b4-966d-9a0107d4eb79" clustered="false" name="genero_pk" physicalName="genero_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC45" populated="true" UUID="9e776095-fdd2-4d45-a172-0b044bf61a4e" ascendingOrDescending="UNSPECIFIED" column-ref="COL42" name="genero_id" physicalName="genero_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB46" populated="true" UUID="dda21b2d-1327-494f-97b0-ad431618eede" name="filme_genero" objectType="TABLE" physicalName="filme_genero" >
+   <remarks></remarks>
+   <folder id="FOLTAB461" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL47" populated="true" UUID="ee764b46-de06-4ae8-9d1c-a75ae08ee6d4" autoIncrement="false" autoIncrementSequenceName="filme_filme_id_seq_2" defaultValue="" name="filme_id" nullable="0" physicalName="filme_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL48" populated="true" UUID="35e052ac-638d-4b57-8a65-ac58a01d5957" autoIncrement="false" autoIncrementSequenceName="genero_genero_id_seq_1" defaultValue="" name="genero_id" nullable="0" physicalName="genero_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB463" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB462" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB464" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX49" populated="true" UUID="8bea35a6-2c73-4041-8bf0-8dded0069177" clustered="false" name="filme_genero_pk" physicalName="filme_genero_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC50" populated="true" UUID="a1518b43-68ab-4175-b8e5-03aeb16b38e4" ascendingOrDescending="UNSPECIFIED" column-ref="COL47" name="filme_id" physicalName="filme_id" />
+     <index-column id="IDC51" populated="true" UUID="d1fb5ded-e3f6-4357-80fb-96b4bc5d0fe9" ascendingOrDescending="UNSPECIFIED" column-ref="COL48" name="genero_id" physicalName="genero_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB52" populated="true" UUID="d8559806-0874-4a72-97e1-5264c492d45b" name="lista" objectType="TABLE" physicalName="lista" >
+   <remarks></remarks>
+   <folder id="FOLTAB521" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL53" populated="true" UUID="22df8c54-fa84-4ec9-ae55-eced31dd8d83" autoIncrement="true" autoIncrementSequenceName="lista_lista_id_seq" defaultValue="" name="lista_id" nullable="0" physicalName="lista_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL54" populated="true" UUID="fc80ebca-ffa0-47c9-863f-68a742dd4b74" autoIncrement="false" autoIncrementSequenceName="lista_titulo_seq" defaultValue="" name="titulo" nullable="0" physicalName="titulo" precision="50" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL55" populated="true" UUID="c98bf8ef-1f97-4c7e-9ba7-73139c57c36c" autoIncrement="false" autoIncrementSequenceName="lista_descricao_seq" defaultValue="" name="descricao" nullable="1" physicalName="descricao" precision="1000" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL56" populated="true" UUID="74d8e2c3-7b6c-4bfa-bbc4-f3fbd22363f0" autoIncrement="false" autoIncrementSequenceName="lista_data_criacao_seq" defaultValue="" name="data_criacao" nullable="0" physicalName="data_criacao" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL57" populated="true" UUID="d18535fe-8790-495a-b93e-b2fe7b4ee494" autoIncrement="false" autoIncrementSequenceName="usuario_usuario_id_seq_2" defaultValue="" name="usuario_id" nullable="0" physicalName="usuario_id" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB523" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB522" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB524" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX58" populated="true" UUID="a5fe410a-dd38-47ec-973e-0d482fc6a5bd" clustered="false" name="lista_pk" physicalName="lista_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC59" populated="true" UUID="78e88133-69cc-43c9-bfe4-ce3c7fc1da5e" ascendingOrDescending="UNSPECIFIED" column-ref="COL53" name="lista_id" physicalName="lista_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB60" populated="true" UUID="efec84c9-1b2d-4e5d-a61d-a0d29b204c6a" name="filme_ator" objectType="TABLE" physicalName="filme_ator" >
+   <remarks></remarks>
+   <folder id="FOLTAB601" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL61" populated="true" UUID="988112f3-002f-47e0-92a5-975caef3d5f1" autoIncrement="false" autoIncrementSequenceName="filme_filme_id_seq_3" defaultValue="" name="filme_id" nullable="0" physicalName="filme_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL62" populated="true" UUID="553872e4-2084-4248-92a9-e58865e06a82" autoIncrement="false" autoIncrementSequenceName="ator_ator_id_seq_1" defaultValue="" name="ator_id" nullable="0" physicalName="ator_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB603" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB602" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB604" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX63" populated="true" UUID="83f24df6-4e6e-4320-96c8-dc5ec4a57e3b" clustered="false" name="filme_ator_pk" physicalName="filme_ator_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC64" populated="true" UUID="81660d83-3225-46a8-907f-58609f04807c" ascendingOrDescending="UNSPECIFIED" column-ref="COL61" name="filme_id" physicalName="filme_id" />
+     <index-column id="IDC65" populated="true" UUID="d72477e1-ec5e-4b7a-9bd6-0cbf63ad093f" ascendingOrDescending="UNSPECIFIED" column-ref="COL62" name="ator_id" physicalName="ator_id" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB66" populated="true" UUID="d5723ff2-3e8d-4acf-8c25-d88d421f1c88" name="filme_lista" objectType="TABLE" physicalName="filme_lista" >
+   <remarks></remarks>
+   <folder id="FOLTAB661" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL67" populated="true" UUID="e45beb77-4e32-454e-8d02-af7d60c4e53a" autoIncrement="false" autoIncrementSequenceName="lista_lista_id_seq_1" defaultValue="" name="lista_id" nullable="0" physicalName="lista_id" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL68" populated="true" UUID="08a7d3d9-41e1-4ebe-b9c2-6afbbd986b9f" autoIncrement="false" autoIncrementSequenceName="filme_filme_id_seq_4" defaultValue="" name="filme_id" nullable="0" physicalName="filme_id" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB663" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB662" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB664" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX69" populated="true" UUID="54b20bf3-30b9-438a-a450-d970003a04b6" clustered="false" name="filme_lista_pk" physicalName="filme_lista_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC70" populated="true" UUID="6ca89c5c-50fe-4a9f-8c66-ad92a43b8fe4" ascendingOrDescending="UNSPECIFIED" column-ref="COL67" name="lista_id" physicalName="lista_id" />
+     <index-column id="IDC71" populated="true" UUID="c86c8350-a83c-460b-9b49-995371cdfc17" ascendingOrDescending="UNSPECIFIED" column-ref="COL68" name="filme_id" physicalName="filme_id" />
+    </index>
+   </folder>
+  </table>
+  <relationships>
+   <relationship id="REL72" populated="true" UUID="e45da059-78a4-48c8-8880-c9ce9376dfc8" deferrability="7" deleteRule="3" fk-table-ref="TAB26" fkCardinality="7" identifying="false" name="usuario_avaliacao_fk" physicalName="usuario_avaliacao_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP73" populated="true" UUID="b8fb96c0-f946-48b7-9395-6b8bf9c671e6" fk-column-ref="COL31" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL74" populated="true" UUID="d6934e1a-f637-4c31-8355-32dab2e1317e" deferrability="7" deleteRule="3" fk-table-ref="TAB52" fkCardinality="7" identifying="false" name="usuario_lista_fk" physicalName="usuario_lista_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP75" populated="true" UUID="3b7d7544-6753-4d8a-ade1-7cc427e665ef" fk-column-ref="COL57" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL76" populated="true" UUID="c653d5d0-5795-44d4-b1fa-a26b3c91c079" deferrability="7" deleteRule="3" fk-table-ref="TAB46" fkCardinality="7" identifying="false" name="filme_filme_genero_fk" physicalName="filme_filme_genero_fk" pk-table-ref="TAB11" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP77" populated="true" UUID="8b462287-a5bf-4527-8d0d-63e17427b368" fk-column-ref="COL47" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL12" />
+   </relationship>
+   <relationship id="REL78" populated="true" UUID="2353cb9d-22d1-4e81-afa3-f99f37d25722" deferrability="7" deleteRule="3" fk-table-ref="TAB60" fkCardinality="7" identifying="false" name="filme_ator_filme_fk" physicalName="filme_ator_filme_fk" pk-table-ref="TAB11" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP79" populated="true" UUID="1a2b9a53-5ae4-498e-a584-c37433184880" fk-column-ref="COL61" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL12" />
+   </relationship>
+   <relationship id="REL80" populated="true" UUID="7f0e101c-8620-4bed-ab24-eac2bd6a957e" deferrability="7" deleteRule="3" fk-table-ref="TAB26" fkCardinality="7" identifying="false" name="filme_avaliacao_fk" physicalName="filme_avaliacao_fk" pk-table-ref="TAB11" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP81" populated="true" UUID="eff2c9cb-306b-4dc9-96c8-b98532ca8f95" fk-column-ref="COL32" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL12" />
+   </relationship>
+   <relationship id="REL82" populated="true" UUID="df302231-94a0-46c4-9b4f-3449ae320aa6" deferrability="7" deleteRule="3" fk-table-ref="TAB66" fkCardinality="7" identifying="false" name="filme_lista_filme_fk" physicalName="filme_lista_filme_fk" pk-table-ref="TAB11" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP83" populated="true" UUID="f3bc45ab-2107-41b9-b18d-d0bc514e9812" fk-column-ref="COL68" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL12" />
+   </relationship>
+   <relationship id="REL84" populated="true" UUID="b712ed8b-fd31-4b7d-83ad-142d6b6d80a0" deferrability="7" deleteRule="3" fk-table-ref="TAB11" fkCardinality="7" identifying="false" name="diretor_filme_fk" physicalName="diretor_filme_fk" pk-table-ref="TAB19" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP85" populated="true" UUID="fe5942dc-e6e4-4eb1-b648-458c69888b0b" fk-column-ref="COL16" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL20" />
+   </relationship>
+   <relationship id="REL86" populated="true" UUID="0992102d-1904-47e6-a9c0-9597d2e622dd" deferrability="7" deleteRule="3" fk-table-ref="TAB60" fkCardinality="7" identifying="false" name="ator_filme_ator_fk" physicalName="ator_filme_ator_fk" pk-table-ref="TAB35" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP87" populated="true" UUID="a022bd9b-0366-4ae5-bd02-ae197df112e0" fk-column-ref="COL62" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL36" />
+   </relationship>
+   <relationship id="REL88" populated="true" UUID="048e6a73-5ec0-4e14-810d-3078cf9596e7" deferrability="7" deleteRule="3" fk-table-ref="TAB46" fkCardinality="7" identifying="false" name="genero_filme_genero_fk" physicalName="genero_filme_genero_fk" pk-table-ref="TAB41" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP89" populated="true" UUID="6bfad528-0e90-41a4-b032-a26d67dbea3d" fk-column-ref="COL48" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL42" />
+   </relationship>
+   <relationship id="REL90" populated="true" UUID="8fe473b0-9fa3-495f-9303-8fcd5e0565c5" deferrability="7" deleteRule="3" fk-table-ref="TAB66" fkCardinality="7" identifying="false" name="lista_filme_lista_fk" physicalName="lista_filme_lista_fk" pk-table-ref="TAB52" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP91" populated="true" UUID="f4a25efd-d180-42dd-9209-5f7b4906bbc8" fk-column-ref="COL67" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL53" />
+   </relationship>
+  </relationships>
+ </target-database>
+ <ddl-generator type="ca.sqlpower.architect.ddl.PostgresDDLGenerator" allow-connection="false" target-schema="public"> </ddl-generator>
+ <liquibase-settings useSeparateChangeSets="false" generateId="false" idStart="1"/>
+ <create-kettle-job-settings filePath="" jobName="" schemaName="" kettleJoinType="0" savingToFile="true" />
+ <play-pen zoom="1.189207115002721" viewportX="0" viewportY="0" relationship-style="rectilinear" names-displayLogicalNames="true" showPrimaryTag="true" showForeignTag="true" showAlternateTag="true" columnVisibility="ALL" relationshipLabelVisibility="true">
+  <table-pane table-ref="TAB1" x="708" y="622" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB11" x="499" y="276" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB19" x="495" y="117" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB26" x="495" y="475" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB35" x="989" y="109" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB41" x="1034" y="299" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB46" x="769" y="299" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB52" x="291" y="634" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB60" x="713" y="116" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB66" x="228" y="296" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-link relationship-ref="REL76" pkConnection="0.5398230088495575" fkConnection="0.5087719298245614" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="33"/>
+  <table-link relationship-ref="REL88" pkConnection="0.6666666666666666" fkConnection="0.6666666666666666" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL84" pkConnection="0.4603174603174603" fkConnection="0.4306930693069307" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL86" pkConnection="0.5492957746478874" fkConnection="0.5614035087719298" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL78" pkConnection="0.5792079207920792" fkConnection="0.4486486486486487" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL72" pkConnection="0.48484848484848486" fkConnection="0.1782178217821782" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="66"/>
+  <table-link relationship-ref="REL74" pkConnection="0.797979797979798" fkConnection="0.6868686868686869" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL80" pkConnection="0.4752475247524752" fkConnection="0.4752475247524752" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL90" pkConnection="0.19270833333333334" fkConnection="0.5459459459459459" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL82" pkConnection="0.504424778761062" fkConnection="0.47368421052631576" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+ </play-pen>
+ <critic-manager>
+  <critic-grouping platformType="Generic" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PrimaryKeyCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.RelationshipMappingTypeCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.EmptyRelationshipCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericSequenceNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetDefaultOnColumnWithNoDefaultCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetNullOnNonNullableColumnCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DuplicateNameCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="DB2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DB2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="H2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.H2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="HSQLDB" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.HSQLDBUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="MySQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLCommentCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="Oracle" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OraclePhysicalNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="PostgreSQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PostgreSQLReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerUnsupportedFeaturesCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2000" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2000UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2005" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2005UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+ </critic-manager>
+ <profiles topNCount="10">
+  </profiles>
+  <olap>
+  </olap>
+  <olap-gui>
+  </olap-gui>
+</architect-project>
